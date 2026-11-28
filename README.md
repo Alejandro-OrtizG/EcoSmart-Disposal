@@ -54,7 +54,7 @@ VITE_API_URL=http://localhost:3001/api
 ## Alcance y limitaciones académicas
 Este código es un prototipo didáctico. Los datos se guardan temporalmente en memoria dentro del backend; por eso se reinician cuando el servidor se detiene. No incluye autenticación, base de datos permanente, gestión de permisos ni integración con gestores externos.
 
-Los plazos de 2 días para residuos orgánicos y 15 días para otras categorías son valores ilustrativos de demostración. No representan plazos legales ni recomendaciones técnicas universales. En una implementación real deben ser configurados y validados por el responsable ambiental, según las características del residuo, sus condiciones de almacenamiento y la normativa aplicable.
+Los plazos de 2 días para residuos orgánicos y 15 días para otras categorías son valores ilustrativos de demostración. Cabe recalcar que no representan plazos legales ni recomendaciones técnicas universales. En una implementación real deben ser configurados y validados por el responsable ambiental, según las características del residuo, sus condiciones de almacenamiento y la normativa aplicable.
 
 ## Pruebas manuales sugeridas
 1. Abrir `/api-docs` y ejecutar `GET /api/residuos`.
@@ -63,12 +63,3 @@ Los plazos de 2 días para residuos orgánicos y 15 días para otras categorías
 4. Buscar por nombre o tipo en la pantalla de residuos.
 5. Cambiar el estado a “Entregado” y verificar el resultado.
 6. Enviar un registro sin nombre y comprobar que la API devuelve un error 400.
-
-## Publicación
-- Subir el proyecto completo a un repositorio GitHub.
-- Publicar `frontend` como sitio estático (comando de compilación `pnpm build`, carpeta de salida `dist`).
-- Publicar `backend` como servicio Node.
-- Configurar `VITE_API_URL` en el frontend con la URL pública del backend.
-- Configurar las reglas de reescritura del alojamiento para que las rutas de React Router devuelvan `index.html`.
-
-Para un despliegue real se debe reemplazar el almacenamiento en memoria por una base de datos y configurar CORS, validaciones, seguridad y respaldos.
