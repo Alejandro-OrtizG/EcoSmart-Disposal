@@ -12,7 +12,7 @@ function App() {
       <aside className="sidebar">
         <div className="brand">
           <span className="brand-icon">♻</span>
-          <div><strong>EcoGestión</strong><small>Empresarial</small></div>
+          <div><strong>EcoSmart</strong><small>Disposal</small></div>
         </div>
         <nav>
           <NavLink to="/" end>▦ <span>Panel principal</span></NavLink>
@@ -24,7 +24,7 @@ function App() {
 
       <main className="main-area">
         <header className="topbar">
-          <div><span className="eyebrow">GESTIÓN AMBIENTAL</span><h1>EcoGestión Empresarial</h1></div>
+          <div><span className="eyebrow">GESTIÓN AMBIENTAL</span><h1>EcoSmart Disposal</h1></div>
           <div className="user-chip"><span className="avatar">A</span><span>Administrador</span></div>
         </header>
 
@@ -41,7 +41,7 @@ function App() {
           <Route path="/nuevo" element={<NuevoResiduo />} />
         </Routes>
 
-        <footer>Prototipo académico · EcoGestión Empresarial</footer>
+        <footer>Prototipo académico · EcoSmart Disposal</footer>
       </main>
     </div>
   );
