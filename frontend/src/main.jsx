@@ -1,10 +1,16 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
+import { HashRouter } from "react-router-dom";
+import { ResiduosProvider } from "./context/ResiduosContext";
+import App from "./App";
+import "./styles.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
-  <div style={{ padding: "40px", fontFamily: "Arial" }}>
-    <h1>EcoSmart Disposal</h1>
-    <p>¡React está funcionando correctamente!</p>
-    <p>Prueba de despliegue en GitHub Pages.</p>
-  </div>
+  <React.StrictMode>
+    <HashRouter>
+      <ResiduosProvider>
+        <App />
+      </ResiduosProvider>
+    </HashRouter>
+  </React.StrictMode>
 );
